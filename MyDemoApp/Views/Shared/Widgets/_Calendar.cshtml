@@ -1,0 +1,91 @@
+@* <div style="border:1px solid #ccc;padding:20px;border-radius:10px;">
+    <h3>📅 Calendar Widget</h3>
+    <div id="calendar"></div>
+</div>
+
+@section Scripts {
+    <link href="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/main.min.css" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/fullcalendar@6.1.15/main.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            var calendarEl = document.getElementById("calendar");
+            var calendar = new FullCalendar.Calendar(calendarEl, {
+                initialView: "dayGridMonth",
+                events: [
+                    { title: "Meeting", start: "2025-10-05" },
+                    { title: "Conference", start: "2025-10-12", end: "2025-10-14" },
+                    { title: "Birthday Party", start: "2025-10-20T19:00:00" }
+                ]
+            });
+            calendar.render();
+        });
+    </script>
+} *@
+
+<div style="max-width:500px; margin:30px auto; text-align:center; font-family:'Segoe UI', sans-serif; background:#fff; border-radius:14px; box-shadow:0 4px 12px rgba(0,0,0,0.12); padding:25px;">
+    <h2 style="color:#555; margin-bottom:6px; font-weight:700; font-size:22px;">2025</h2>
+    <h1 style="font-size:32px; letter-spacing:1px; margin-bottom:20px; color:#ff80ab; text-transform:uppercase;">
+        October
+    </h1>
+
+    <table style="width:100%; border-collapse:collapse; font-size:16px; font-weight:600; color:#444;">
+        <thead>
+            <tr>
+                <th style="padding:10px; color:#ef9a9a;">S</th>
+                <th style="padding:10px; color:#80deea;">M</th>
+                <th style="padding:10px; color:#a5d6a7;">T</th>
+                <th style="padding:10px; color:#ffcc80;">W</th>
+                <th style="padding:10px; color:#ce93d8;">T</th>
+                <th style="padding:10px; color:#9fa8da;">F</th>
+                <th style="padding:10px; color:#f48fb1;">S</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td style="padding:12px; border-radius:8px; background:#f3e5f5;">1</td>
+                <td style="padding:12px; border-radius:8px; background:#e8f5e9;">2</td>
+                <td style="padding:12px; border-radius:8px; background:#fff3e0;">3</td>
+                <td style="padding:12px; border-radius:8px; background:#fce4ec;">4</td>
+            </tr>
+            <tr>
+                <td style="padding:12px; border-radius:8px; background:#f8bbd0;">5</td>
+                <td style="padding:12px; border-radius:8px; background:#e3f2fd;">6</td>
+                <td style="padding:12px; border-radius:8px; background:#f1f8e9;">7</td>
+                <td style="padding:12px; border-radius:8px; background:#fff8e1;">8</td>
+                <td style="padding:12px; border-radius:8px; background:#ede7f6;">9</td>
+                <td style="padding:12px; border-radius:8px; background:#e8eaf6;">10</td>
+                <td style="padding:12px; border-radius:8px; background:#fce4ec;">11</td>
+            </tr>
+            <tr>
+                <td style="padding:12px; border-radius:8px; background:#fff9c4;">12</td>
+                <td style="padding:12px; border-radius:8px; background:#c8e6c9;">13</td>
+                <td style="padding:12px; border-radius:8px; background:#b2ebf2;">14</td>
+                <td style="padding:12px; border-radius:8px; background:#ffe0b2;">15</td>
+                <td style="padding:12px; border-radius:8px; background:#f3e5f5;">16</td>
+                <td style="padding:12px; border-radius:8px; background:#e8f5e9;">17</td>
+                <td style="padding:12px; border-radius:8px; background:#fff3e0;">18</td>
+            </tr>
+            <tr>
+                <td style="padding:12px; border-radius:8px; background:#e3f2fd;">19</td>
+                <td style="padding:12px; border-radius:8px; background:#f1f8e9;">20</td>
+                <td style="padding:12px; border-radius:8px; background:#fff8e1;">21</td>
+                <td style="padding:12px; border-radius:8px; background:#ede7f6;">22</td>
+                <td style="padding:12px; border-radius:8px; background:#e8eaf6;">23</td>
+                <td style="padding:12px; border-radius:8px; background:#fce4ec;">24</td>
+                <td style="padding:12px; border-radius:8px; background:#fff9c4;">25</td>
+            </tr>
+            <tr>
+                <td style="padding:12px; border-radius:8px; background:#c8e6c9;">26</td>
+                <td style="padding:12px; border-radius:8px; background:#b2ebf2;">27</td>
+                <td style="padding:12px; border-radius:8px; background:#ffe0b2;">28</td>
+                <td style="padding:12px; border-radius:8px; background:#f3e5f5;">29</td>
+                <td style="padding:12px; border-radius:8px; background:#e8f5e9;">30</td>
+                <td style="padding:12px; border-radius:8px; background:#fff3e0;">31</td>
+                <td></td>
+            </tr>
+        </tbody>
+    </table>
+</div>

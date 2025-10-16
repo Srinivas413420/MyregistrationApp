@@ -1,0 +1,48 @@
+<div id="calendarWidget" style="font-family: Arial, sans-serif; padding: 10px;">
+<h3 id="monthYear"></h3>
+<table style="width: 100%; border-collapse: collapse; text-align: center;">
+<thead>
+<tr>
+<th>Sun</th><th>Mon</th><th>Tue</th><th>Wed</th><th>Thu</th><th>Fri</th><th>Sat</th>
+</tr>
+</thead>
+<tbody id="calendarBody"></tbody>
+</table>
+</div>
+ 
+<script>
+    function generateCalendar() {
+        const today = new Date();
+        const year = today.getFullYear();
+        const month = today.getMonth();
+        const firstDay = new Date(year, month, 1).getDay();
+        const daysInMonth = new Date(year, month + 1, 0).getDate();
+ 
+        document.getElementById("monthYear").innerText =
+            today.toLocaleString('default', { month: 'long' }) + ' ' + year;
+ 
+        let calendarBody = document.getElementById("calendarBody");
+        calendarBody.innerHTML = '';
+ 
+        let row = document.createElement("tr");
+        for (let i = 0; i < firstDay; i++) {
+            row.appendChild(document.createElement("td"));
+        }
+ 
+        for (let day = 1; day <= daysInMonth; day++) {
+            if (row.children.length === 7) {
+                calendarBody.appendChild(row);
+                row = document.createElement("tr");
+            }
+ 
+            let cell = document.createElement("td");
+            cell.textContent = day;
+            cell.style.padding = "5px";
+            row.appendChild(cell);
+        }
+ 
+        calendarBody.appendChild(row);
+    }
+ 
+    document.addEventListener("DOMContentLoaded", generateCalendar);
+</script>

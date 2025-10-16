@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "My Dashboard";
+}
+
+<h1 class="text-center">🌟 My Mvc Widgets</h1>
+
+<div style="display:grid;grid-template-columns:repeat(2,1fr);gap:20px;margin-top:30px;">
+    @await Html.PartialAsync("Widgets/_Calendar")
+    @await Html.PartialAsync("Widgets/_MusicPlayer")
+    @await Html.PartialAsync("Widgets/_Clock")
+    @await Html.PartialAsync("Widgets/_Weather")
+    
+</div>
